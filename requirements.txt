@@ -17,7 +17,7 @@ gitdb==4.0.12
 GitPython==3.1.45
 hf-xet==1.1.5
 huggingface-hub==0.34.1
-idna==3.10
+idna==3.15
 Jinja2==3.1.6
 latex2sympy2_extended==1.10.2
 MarkupSafe==3.0.2
