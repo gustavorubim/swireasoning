@@ -12,7 +12,7 @@ dill==0.3.8
 docker-pycreds==0.4.0
 filelock==3.18.0
 frozenlist==1.7.0
-fsspec==2024.9.0
+fsspec==2026.6.0
 gitdb==4.0.12
 GitPython==3.1.45
 hf-xet==1.1.5
